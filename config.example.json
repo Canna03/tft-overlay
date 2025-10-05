@@ -1,0 +1,15 @@
+{
+  "riot": {
+    "apiKey": "YOUR_RIOT_API_KEY_HERE",
+    "region": "na1"
+  },
+  "app": {
+    "summonerName": "YourSummonerName",
+    "autoStart": false,
+    "overlayPosition": {
+      "x": 0,
+      "y": 0
+    },
+    "theme": "dark"
+  }
+}

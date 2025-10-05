@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  -webkit-app-region: drag; /* Makes window draggable */
+}
+
+.overlay-container {
+  width: 400px;
+  background: rgba(20, 20, 30, 0.95);
+  border: 2px solid rgba(255, 215, 0, 0.5);
+  border-radius: 10px;
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  background: rgba(10, 10, 20, 0.8);
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 8px 8px 0 0;
+}
+
+.header h3 {
+  font-size: 14px;
+  color: #ffd700;
+}
+
+.controls {
+  -webkit-app-region: no-drag; /* Buttons should be clickable */
+  display: flex;
+  gap: 5px;
+}
+
+.controls button {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.controls button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.content {
+  padding: 15px;
+  max-height: 550px;
+  overflow-y: auto;
+  -webkit-app-region: no-drag;
+}
+
+.status {
+  background: rgba(0, 200, 100, 0.2);
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.info-section, .recommendations {
+  margin-bottom: 15px;
+}
+
+.info-section h4, .recommendations h4 {
+  font-size: 14px;
+  color: #ffd700;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+  padding-bottom: 5px;
+}
+
+#gameInfo p {
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+#recsContent {
+  font-size: 12px;
+  line-height: 1.5;
+}

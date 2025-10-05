@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>TFT Overlay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="overlay-container">
+    <div class="header">
+      <h3>TFT Overlay</h3>
+      <div class="controls">
+        <button id="settingsBtn" title="Settings">⚙️</button>
+        <button id="lockBtn" title="Toggle Lock">🔒</button>
+        <button id="minimizeBtn" title="Minimize">_</button>
+      </div>
+    </div>
+    
+    <div class="content">
+      <div class="status">
+        <span id="gameStatus">Waiting for game...</span>
+      </div>
+
+      <div class="info-section">
+        <h4>Current Game Info</h4>
+        <div id="gameInfo">
+          <p>Summoner: <span id="summonerName">-</span></p>
+          <p>Round: <span id="roundInfo">-</span></p>
+        </div>
+      </div>
+
+      <div class="recommendations">
+        <h4>Recommendations</h4>
+        <div id="recsContent">
+          <p>No active game detected</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="overlay.js"></script>
+</body>
+</html>

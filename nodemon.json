@@ -1,0 +1,21 @@
+{
+  "watch": [
+    "src/**/*",
+    "main.js",
+    "preload.js",
+    "package.json"
+  ],
+  "ext": "js,json,html,css",
+  "ignore": [
+    "node_modules/**/*",
+    "dist/**/*",
+    "build/**/*",
+    "config.json"
+  ],
+  "exec": "electron .",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "delay": 1000,
+  "verbose": true
+}
